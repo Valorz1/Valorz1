@@ -4,19 +4,19 @@
   <clipPath id="bar"><rect x="24" y="56" width="332" height="10" rx="5"/></clipPath>
   <rect x="24" y="56" width="332" height="10" rx="5" fill="#272727"/>
   <g clip-path="url(#bar)">
-    <rect x="24.00" y="56" width="135.71" height="10" fill="#3572A5"/>
-    <rect x="159.71" y="56" width="91.47" height="10" fill="#F1E05A"/>
-    <rect x="251.17" y="56" width="50.57" height="10" fill="#E34C26"/>
-    <rect x="301.75" y="56" width="40.07" height="10" fill="#563D7C"/>
-    <rect x="341.82" y="56" width="12.75" height="10" fill="#B07219"/>
+    <rect x="24.00" y="56" width="136.33" height="10" fill="#3572A5"/>
+    <rect x="160.33" y="56" width="91.18" height="10" fill="#F1E05A"/>
+    <rect x="251.51" y="56" width="50.41" height="10" fill="#E34C26"/>
+    <rect x="301.92" y="56" width="39.95" height="10" fill="#563D7C"/>
+    <rect x="341.87" y="56" width="12.71" height="10" fill="#B07219"/>
     <rect x="354.57" y="56" width="1.43" height="10" fill="#3178C6"/>
   </g>
   <circle cx="29" cy="93" r="5" fill="#3572A5"/>
-  <text x="40" y="98" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#BDBDBD">Python <tspan fill="#F4F4F4" font-weight="600">40.8%</tspan></text>
+  <text x="40" y="98" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#BDBDBD">Python <tspan fill="#F4F4F4" font-weight="600">41.0%</tspan></text>
   <circle cx="199" cy="93" r="5" fill="#F1E05A"/>
-  <text x="210" y="98" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#BDBDBD">JavaScript <tspan fill="#F4F4F4" font-weight="600">27.5%</tspan></text>
+  <text x="210" y="98" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#BDBDBD">JavaScript <tspan fill="#F4F4F4" font-weight="600">27.4%</tspan></text>
   <circle cx="29" cy="119" r="5" fill="#E34C26"/>
-  <text x="40" y="124" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#BDBDBD">HTML <tspan fill="#F4F4F4" font-weight="600">15.2%</tspan></text>
+  <text x="40" y="124" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#BDBDBD">HTML <tspan fill="#F4F4F4" font-weight="600">15.1%</tspan></text>
   <circle cx="199" cy="119" r="5" fill="#563D7C"/>
   <text x="210" y="124" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#BDBDBD">CSS <tspan fill="#F4F4F4" font-weight="600">12.0%</tspan></text>
   <circle cx="29" cy="145" r="5" fill="#B07219"/>
