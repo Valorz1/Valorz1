@@ -78,7 +78,6 @@ A selection of things I've designed, built or worked on, on my own and in teams.
 
 **AI / ML / retrieval**
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![LlamaIndex](https://img.shields.io/badge/LlamaIndex-5B21B6?style=flat-square)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-2563EB?style=flat-square)
 ![Ollama](https://img.shields.io/badge/Ollama-181818?style=flat-square)
