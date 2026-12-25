@@ -4,7 +4,7 @@
 
 ### Hey, I'm Parmbir! 👋
 
-**Second-year BSc Computer Science (AI) student at Brunel University of London**
+**Second-year BSc Computer Science student at Brunel University of London**
 
 I build useful software, dig into how systems break, and make things work better, whether that's a phishing analyser, a local AI assistant or a robot.
 
@@ -25,7 +25,7 @@ I build useful software, dig into how systems break, and make things work better
 I learn by turning an idea into something that can be tested and used. My interests sit where **software engineering, cybersecurity and applied AI** overlap.
 
 - 🎯 **Seeking:** A 12-month placement from **summer 2027** in software engineering, AI or cybersecurity.
-- 💼 **Experience:** Information Security Intern at **SCS Railways (HS2 London Tunnels)**, plus an AI/ML virtual internship.
+- 💼 **Experience:** Information Security Intern at **SCS Railways (HS2 London Tunnels)**, plus an AI/ML virtual programme (simulation).
 - 🔐 **Interested in:** Application security, identity and access, backend systems, local AI and practical ML.
 - 🏆 **Proud of:** Microsoft recognition at the **Hillingdon × Brunel Hackathon 2026**, and an A* for Software Implementation in Year 1.
 - 🤝 **Community:** PAL Leader, Widening Access Student Ambassador, and Co-founder and Treasurer of Brunel's Cybersecurity Society.
@@ -37,10 +37,10 @@ I learn by turning an idea into something that can be tested and used. My intere
 - Supported a **passwordless authentication rollout for ~1,000 staff**: wrote the passkey setup guide, sent rollout communications and handled staff queries.
 - Configured Named and Trusted Locations for **Conditional Access** policies in **Microsoft Entra ID** in a live environment, and reviewed contractor access for least privilege.
 - Investigated suspicious sign-ins, such as unexpected overseas logins, using Entra ID and **Microsoft Defender**.
-- Built a **Power Automate** workflow that scores suppliers' risk assessments against ISO 27001 and Cyber Essentials and replies automatically with their risk status; tracked findings in **Azure DevOps**.
+- Helped build a **Power Automate** workflow that scores suppliers' risk assessments against ISO 27001 and Cyber Essentials and replies automatically with their risk status; tracked findings in **Azure DevOps**.
 - Took part in third-party threat-modelling workshops, and documented and presented the case for stopping personal VPN use on the company network.
 
-**AI/ML Virtual Intern · ArithMatrix Technologies (remote)** · *Sep – Oct 2026*
+**AI/ML Virtual Programme (Simulation) · ArithMatrix Technologies (remote)** · *Sep – Oct 2026*
 - **Customer segmentation:** RFM and K-Means across 540k+ transactions (4,325 customers); found that 15.9% of customers generate 63.9% of revenue.
 - **Spam classifier:** TF-IDF and logistic regression with 98.84% accuracy and 93.89% spam recall.
 - **Q-Learning agent:** a 10×10 grid world in NumPy with a tabular agent trained from scratch; win rate rose from 0.4% to 99.2%, and the path was verified optimal with BFS.
