@@ -12,15 +12,15 @@
     <rect x="346.43" y="56" width="9.57" height="10" fill="#B07219"/>
   </g>
   <circle cx="29" cy="93" r="5" fill="#3572A5"/>
-  <text x="40" y="98" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#BDBDBD">Python <tspan fill="#F4F4F4" font-weight="600">36.7%</tspan></text>
+  <text x="40" y="98" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#BDBDBD">Python <tspan fill="#F4F4F4" font-weight="600">36.4%</tspan></text>
   <circle cx="199" cy="93" r="5" fill="#F1E05A"/>
-  <text x="210" y="98" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#BDBDBD">JavaScript <tspan fill="#F4F4F4" font-weight="600">24.3%</tspan></text>
+  <text x="210" y="98" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#BDBDBD">JavaScript <tspan fill="#F4F4F4" font-weight="600">24.1%</tspan></text>
   <circle cx="29" cy="119" r="5" fill="#E34C26"/>
-  <text x="40" y="124" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#BDBDBD">HTML <tspan fill="#F4F4F4" font-weight="600">13.3%</tspan></text>
+  <text x="40" y="124" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#BDBDBD">HTML <tspan fill="#F4F4F4" font-weight="600">13.2%</tspan></text>
   <circle cx="199" cy="119" r="5" fill="#3178C6"/>
-  <text x="210" y="124" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#BDBDBD">TypeScript <tspan fill="#F4F4F4" font-weight="600">12.6%</tspan></text>
+  <text x="210" y="124" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#BDBDBD">TypeScript <tspan fill="#F4F4F4" font-weight="600">12.5%</tspan></text>
   <circle cx="29" cy="145" r="5" fill="#563D7C"/>
-  <text x="40" y="150" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#BDBDBD">CSS <tspan fill="#F4F4F4" font-weight="600">9.6%</tspan></text>
+  <text x="40" y="150" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#BDBDBD">CSS <tspan fill="#F4F4F4" font-weight="600">9.5%</tspan></text>
   <circle cx="199" cy="145" r="5" fill="#B07219"/>
-  <text x="210" y="150" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#BDBDBD">Java <tspan fill="#F4F4F4" font-weight="600">2.9%</tspan></text>
+  <text x="210" y="150" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#BDBDBD">Java <tspan fill="#F4F4F4" font-weight="600">2.8%</tspan></text>
 </svg>
